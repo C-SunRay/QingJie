@@ -1,0 +1,7 @@
+/build/
+/QingJie.exe
+/.vs/
+*.obj
+*.pdb
+*.ilk
+*.res
